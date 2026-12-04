@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3818": {
-      "messageId": 3818,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:43:54.828Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO6msSmWoNMliHt5wJcICKByFsuZq1AAIZCQACdbiRRBn5lMCgkPKFPQQ",
-      "fileName": "Fuji_X_Weekly_— Film_Recipes_v1_18_0_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 22923886
-    }
-  }
+  "items": {}
 }
