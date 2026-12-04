@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3794": {
-      "messageId": 3794,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:28:07.104Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO0msSlbZZaJ_TbOu2zA2leZ743xOiAAIJCQACdbiRRKUBkYq3SdNpPQQ",
-      "fileName": "Picsart_AI_Photo_Editor,_Video_v31_2_3_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 131727045
-    }
-  }
+  "items": {}
 }
