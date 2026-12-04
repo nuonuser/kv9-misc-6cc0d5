@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:3842": {
+      "messageId": 3842,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-04T10:56:24.192Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAIPAmsSnFj8XRmbDNGTeK6iN_TWW3J3AAInCQACdbiRRE2r3v0iQBCwPQQ",
+      "fileName": "Facetune_Photo_&_Video_Editor_v26_40_Subscription_Unlocked_blatant.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 424598978
+    }
+  }
 }
