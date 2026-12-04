@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3899": {
-      "messageId": 3899,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T11:30:19.808Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIPO2sSpEt82avlFpb01DgJ-_Ca4Bt-AAJICQACdbiRRPUb1QACzCfyPQQ",
-      "fileName": "Labbet_Photo_&_Video_Editing_v2_70_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 85746550
-    }
-  }
+  "items": {}
 }
