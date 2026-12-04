@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3776": {
-      "messageId": 3776,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:16:52.660Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIOwGsSkxQnIZo5BAEO49zdKQ6MUtH5AAJVCQACdbiRRNmxFgiLO4CrPQQ",
-      "fileName": "Calm v7.7 Lifetime Unlocked blatant Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 127501934
-    }
-  }
+  "items": {}
 }
