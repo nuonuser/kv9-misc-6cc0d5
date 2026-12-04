@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3803": {
-      "messageId": 3803,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:31:54.858Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO22sSlppdYVNivRiQSefaQkHIKZ9OAAINCQACdbiRRCI-Xvgphq8kPQQ",
-      "fileName": "Boxing_Training_Bag_Workouts_v2_6_8_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 29944399
-    }
-  }
+  "items": {}
 }
