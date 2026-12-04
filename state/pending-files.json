@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3848": {
-      "messageId": 3848,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T11:07:15.238Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIPCGsSnuO6byAtIt0qq4E-288W7r8dAAIsCQACdbiRRPfKV0fIaXqhPQQ",
-      "fileName": "Weather_Radar_NOAA_Channel_v6_4_4_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 133677751
-    }
-  }
+  "items": {}
 }
