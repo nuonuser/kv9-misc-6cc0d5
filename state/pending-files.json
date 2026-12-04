@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3824": {
-      "messageId": 3824,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:46:25.819Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO8GsSmgFhvBysm5QeY-bdz2zOZQEqAAIdCQACdbiRRMwPP5T2oOdxPQQ",
-      "fileName": "Busuu_Language_Learning_App_v30_35_0_PremiumPlus_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 194874197
-    }
-  }
+  "items": {}
 }
