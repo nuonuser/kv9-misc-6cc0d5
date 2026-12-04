@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3854": {
-      "messageId": 3854,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T11:09:32.904Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIPDmsSn2yh-BZpWKex2VlMUiJ5F32UAAIxCQACdbiRRB_6VEIfFSuhPQQ",
-      "fileName": "ProFit_Workout_Planner_v8_9_3_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 55221021
-    }
-  }
+  "items": {}
 }
