@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3806": {
-      "messageId": 3806,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:32:33.647Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO3msSlsGzOjDBz_PlYHXChYpj3NUzAAIOCQACdbiRROA_2bMQXTLAPQQ",
-      "fileName": "SHRED_Fitness_&_Gym_Workouts_v6_0_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 104989779
-    }
-  }
+  "items": {}
 }
