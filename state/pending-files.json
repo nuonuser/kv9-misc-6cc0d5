@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3896": {
-      "messageId": 3896,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T11:27:23.393Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIPOGsSo5u_W08L3OfAZEFDoGHaj4xbAAJGCQACdbiRRA1_AdPZC-5NPQQ",
-      "fileName": "TOR_Browser_Onion_VPN_&_Orbot_v12_8_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 177856362
-    }
-  }
+  "items": {}
 }
