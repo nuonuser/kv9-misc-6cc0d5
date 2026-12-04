@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3902": {
-      "messageId": 3902,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T11:31:17.352Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIPPmsSpIW6qIpwSSt9w1bRUL0QctDcAAJJCQACdbiRRL5Y2FG4SwG3PQQ",
-      "fileName": "3D_Modeling_Blender_Shapeyard_v5_35_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 98881547
-    }
-  }
+  "items": {}
 }
