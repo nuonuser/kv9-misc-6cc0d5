@@ -1,0 +1,66 @@
+# لینک‌یار فقط ۱۰ صبح تا ۱۰ شب تهران (06:30 تا 18:30 UTC):
+# - long-polling فوری (جواب چندثانیه‌ای)
+# - دو اجرای ~۶ساعته: 06:30 و 12:30 UTC. هر اجرا خودش تا مرز بعدی (12:28 / 18:28 UTC) زنده می‌ماند
+# - بدون RESPAWN_PAT (زنجیره‌ای در کار نیست)
+name: Telegram poll
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-poll
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Run bot (instant long-polling until 18:28 / 12:28 UTC)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_BRANCH: ${{ github.event.repository.default_branch }}
+          STORAGE_BACKEND: github
+          ALLOWED_USER_IDS: ${{ vars.ALLOWED_USER_IDS }}
+          FILE_TTL_HOURS: "6"
+          ADMIN_USER_IDS: "6325075744"
+          MAX_FILE_BYTES: "2147483648"
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          PORT: "38471"
+        run: |
+          now=$(date -u +%s)
+          day=$(date -u +%Y-%m-%d)
+          h=$(date -u +%H)
+          # مرز پایان: اگر قبل 12:00 UTC هستیم 12:28، وگرنه 18:28 UTC
+          if [ "$h" -lt 12 ]; then end=$(date -u -d "$day 12:28:00" +%s); else end=$(date -u -d "$day 18:28:00" +%s); fi
+          dur=$((end - now))
+          # اجرای دستی: حداکثر ۵ ساعت و ۵۰ دقیقه
+          if [ "$dur" -gt 21000 ]; then dur=21000; fi
+          if [ "$dur" -lt 60 ]; then echo "خارج از ساعت کاری (۱۰ تا ۲۲ تهران) — اجرا نمی‌شود"; exit 0; fi
+          echo "bot will run for ${dur}s"
+          timeout --signal=SIGINT "$dur" npm start || code=$?
+          if [ "${code:-0}" = "124" ] || [ "${code:-0}" = "0" ]; then
+            exit 0
+          fi
+          exit "${code:-1}"
