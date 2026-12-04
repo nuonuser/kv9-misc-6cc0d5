@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3762": {
-      "messageId": 3762,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:09:59.392Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIOsmsSkXb5nUiNwAwMFo2_cCEaCVXiAAKTCQACdbiRRFi6sTeKeXlzPQQ",
-      "fileName": "Piano_Keyboard_Lessons_&_Game_v3_66_00_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 160742700
-    }
-  }
+  "items": {}
 }
