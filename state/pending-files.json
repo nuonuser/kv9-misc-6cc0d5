@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3815": {
-      "messageId": 3815,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:36:21.878Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO52sSl6WUo-2iR2lanNpeNX8srcssAAIWCQACdbiRRES43QuKuD9YPQQ",
-      "fileName": "Pillow_Sleep_Tracker_v6_7_5_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 577018226
-    }
-  }
+  "items": {}
 }
