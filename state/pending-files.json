@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:3827": {
-      "messageId": 3827,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-04T10:49:52.386Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIO82sSmtAIkexL70KYXJAhFWO5acD8AAIfCQACdbiRRP9UFi7nOIPsPQQ",
-      "fileName": "Elevate_Brain_Training_Games_v5_268_1_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 478159503
-    }
-  }
+  "items": {}
 }
