@@ -186,17 +186,6 @@
       "fileName": "NeoServer_SSH_Mosh_Terminal_v9_0_1_Subscription_Unlocked_blatant.ipa",
       "mimeType": "application/zip",
       "fileSize": 34926252
-    },
-    "110124351:4018": {
-      "messageId": 4018,
-      "chatId": 110124351,
-      "userId": 110124351,
-      "createdAt": "2026-12-06T15:56:22.899Z",
-      "kind": "سند",
-      "fileId": "BQACAgQAAxkBAAIPsmsVhaaT18F4afOMg6TX1bMjwWUbAAKBHAACOmhZU4TZo7Uy3368PQQ",
-      "fileName": "libswiftrest.dylib",
-      "mimeType": "application/binary",
-      "fileSize": 1641296
     }
   }
 }
