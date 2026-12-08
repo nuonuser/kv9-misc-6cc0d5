@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4109": {
-      "messageId": 4109,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-08T05:02:48.818Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIP9GsXavAE8YYssKAoCqF7RFvxeukbAALHCQACjGG4RGW9qTAHk5cNPQQ",
-      "fileName": "Infuse v8.5.12 Infuse Plus v2.6 blatant Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 102640137
-    }
-  }
+  "items": {}
 }
