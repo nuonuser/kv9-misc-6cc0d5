@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4118": {
-      "messageId": 4118,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-08T05:08:11.537Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQFmsXkLtNhVA9G3U9u90pmeaPVU9IAALdCAACt4fARP05g8OjZpXtPQQ",
-      "fileName": "Sparkle 1.7.0 (IG 458.0.0) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 406327739
-    }
-  }
+  "items": {}
 }
