@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4286": {
-      "messageId": 4286,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-10T07:54:46.882Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQvmsaWsZmfWDyhID10cjv_F4oDo8_AAK7BwACR2_ZRBG7DjEgRAauPQQ",
-      "fileName": "Dropshare_File_Sharing_Tool_v3_69_1_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 72380652
-    }
-  }
+  "items": {}
 }
