@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4256": {
-      "messageId": 4256,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-10T07:40:50.010Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQoGsaV4GO8QLsM0b_nwW5zm3SKe3JAAKvBwACR2_ZRBI7BFpH2pa2PQQ",
-      "fileName": "VN_Photo_&_Video_Editor_v2_27_0_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 518602163
-    }
-  }
+  "items": {}
 }
