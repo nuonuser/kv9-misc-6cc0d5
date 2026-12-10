@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4298": {
-      "messageId": 4298,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-10T08:00:05.639Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQymsaXAW8Ix3D44Uh3zXCTyV0D56IAALBBwACR2_ZRAFEa_-e_Oi9PQQ",
-      "fileName": "Duolingo_Learn_Languages_v7_151_1_Duolingo_MAX_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 214655219
-    }
-  }
+  "items": {}
 }
