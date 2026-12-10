@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4283": {
-      "messageId": 4283,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-10T07:53:43.585Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQu2saWoea_ScWjXy7-RHLWPHOKpv3AAK6BwACR2_ZRDm6RmTeV2GXPQQ",
-      "fileName": "Piano ٞ v2.27.3 Subscription Unlocked blatant Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 114602016
-    }
-  }
+  "items": {}
 }
