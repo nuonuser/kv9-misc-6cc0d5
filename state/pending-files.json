@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4338": {
-      "messageId": 4338,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-11T08:08:23.466Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIQ8msbr3eI8pfcP7lPZxCNtsTTLhZGAAKiCgACLi_YRHFz_r4z1WKpPQQ",
-      "fileName": "Facebook 590.1.0 (iQFace 1.2) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 268295707
-    }
-  }
+  "items": {}
 }
