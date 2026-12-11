@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4341": {
-      "messageId": 4341,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-11T08:10:15.547Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIQ9Wsbr-eGxSttd68FH7hNQmT8Xvq-AAKZsQACW-7ZSKxBH-h5-itYPQQ",
-      "fileName": "West_-_Film___Effects_26.0.0_1796937166.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 146325726
-    }
-  }
+  "items": {}
 }
