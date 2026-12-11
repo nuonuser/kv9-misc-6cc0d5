@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "110124351:4316": {
+      "messageId": 4316,
+      "chatId": 110124351,
+      "userId": 110124351,
+      "createdAt": "2026-12-11T06:03:44.167Z",
+      "kind": "سند",
+      "fileId": "BQACAgQAAxkBAAIQ3GsbLjCjguqHlyhXVoF32muQyI9VAAKlIQACoSR4ULuWhYmIGtS6PQQ",
+      "fileName": "SubwaySurfers-ModKit.zip",
+      "mimeType": "application/zip",
+      "fileSize": 4920235
+    }
+  }
 }
