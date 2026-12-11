@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4344": {
+      "messageId": 4344,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-11T08:34:33.285Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAIQ-GsbtZlPxiSiEjePZtRE8-pT2bzfAAJXCgACyAnZRCiZjo93KC5gPQQ",
+      "fileName": "Swipewipe  Photo Cleaner v3.5.9 Pro Unlocked blatant Patched.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 115862481
+    }
+  }
 }
