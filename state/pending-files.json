@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4383": {
+      "messageId": 4383,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-12T06:51:25.029Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAIRH2sc7uyi-iZqFcMZgcpKuSAnKdgoAAI-CgACyAnhROnj8CMnnVXiPQQ",
+      "fileName": "Dazz Cam - Vintage Camera v2.18.2 Dazz Pro blatant Patched.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 123492598
+    }
+  }
 }
