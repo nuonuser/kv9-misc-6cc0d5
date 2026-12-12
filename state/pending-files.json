@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4392": {
-      "messageId": 4392,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-12T06:55:07.316Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRKGsc78vQNNhZqsZMLeJ4HR5n6Ww1AALWCQACyAnhRPLFbq-3tfONPQQ",
-      "fileName": "FreeYourMusic_Move_Playlists_v11_5_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 26726278
-    }
-  }
+  "items": {}
 }
