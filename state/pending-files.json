@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4502": {
-      "messageId": 4502,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:55:34.453Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIRlmsfkuaU5f0bpsBiR7Pvp_Pm-O7aAAJHpAAC6M_oSERkK0QBdVfiPQQ",
-      "fileName": "‎VinylStudio_v1.13.11_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 109223363
-    }
-  }
+  "items": {}
 }
