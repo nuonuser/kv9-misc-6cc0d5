@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4532": {
-      "messageId": 4532,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T07:13:37.539Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRtGsflyFD6_6cvLRxM8nyBO26aR8xAAL0CQACqjYAAUW0C0V5s_R8jj0E",
-      "fileName": "LUT_Studio_Color_Grading_App_v4_1_6_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 195176675
-    }
-  }
+  "items": {}
 }
