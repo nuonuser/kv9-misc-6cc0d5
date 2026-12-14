@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4493": {
-      "messageId": 4493,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:30:07.358Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRjWsfjO-ZnnvOKj4_mUuhIE3T548-AAIeCAACNfn5RJKgYufAwDxsPQQ",
-      "fileName": "Boostcamp_Workout_Tracker_v272_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 103407452
-    }
-  }
+  "items": {}
 }
