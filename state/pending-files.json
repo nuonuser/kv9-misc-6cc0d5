@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4508": {
-      "messageId": 4508,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:57:36.942Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIRnGsfk2BayMoc1EWb1r1HlI7b-J2mAAICrgAC6M_gSDl_VvYErndqPQQ",
-      "fileName": "‎ Alarmy_v26.45.0_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 121798072
-    }
-  }
+  "items": {}
 }
