@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4466": {
-      "messageId": 4466,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:19:08.184Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRcmsfilzRnn3LpOqDyshrekoFCKYnAAJwCAACNfn5RMPpXEA3LxwAAT0E",
-      "fileName": "Mobile_Scanner_App_Scan_PDF_v2_28_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 101327884
-    }
-  }
+  "items": {}
 }
