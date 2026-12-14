@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4478": {
-      "messageId": 4478,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:23:24.674Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRfmsfi1zTiTryMvQMlRB-XGfjgT3PAAKeDwACNfnxRDNr8xhuC5Y0PQQ",
-      "fileName": "Weather_Live°_Local_Forecast_v7_24_46_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 179559227
-    }
-  }
+  "items": {}
 }
