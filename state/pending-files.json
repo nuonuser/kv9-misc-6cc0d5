@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4517": {
-      "messageId": 4517,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T07:01:32.098Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIRpWsflEvva3JOUlQbLFWTUI5G9ZrxAAJYsQACq4bxSPUv1fJ7peIQPQQ",
-      "fileName": "Zeta_Stitch_-_Long_Screenshots_2.3.7_1797117284.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 22135450
-    }
-  }
+  "items": {}
 }
