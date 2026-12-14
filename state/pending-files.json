@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4529": {
-      "messageId": 4529,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-14T07:07:16.449Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRsWsflaS85F06nKuoGxme02CoJT_rAAJTCQACYyMBRey7vBXTJWfJPQQ",
-      "fileName": "YouTube 21.50.4 (YTKACE 1.2.2) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 158075201
-    }
-  }
+  "items": {}
 }
