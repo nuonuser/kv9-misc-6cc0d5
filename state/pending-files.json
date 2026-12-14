@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4475": {
-      "messageId": 4475,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T06:22:03.553Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRe2sfiwvCFY0939cdfht-yB1XEAW1AAKbDwACNfnxROw98Bdr-vSGPQQ",
-      "fileName": "Simply_Guitar_Learn_Guitar_v10_33_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 157769411
-    }
-  }
+  "items": {}
 }
