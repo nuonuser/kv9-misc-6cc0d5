@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4526": {
-      "messageId": 4526,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-14T07:06:39.133Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRrmsflX-KI5JLSCO-5OujPUt4TwFyAAJCCQACYyMBRYyLTOEbzE4kPQQ",
-      "fileName": "YTMUltimate+ 9.50.2 [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 126231232
-    }
-  }
+  "items": {}
 }
