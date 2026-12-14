@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4523": {
-      "messageId": 4523,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-14T07:04:10.795Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIRq2sflOp1fufwq10cakBVxOLE3kfPAAIGqwACLevwSH5xsXSRXHqJPQQ",
-      "fileName": "Tone_Studio_Photo_Video_Editor_4.24_1797108221.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 673142345
-    }
-  }
+  "items": {}
 }
