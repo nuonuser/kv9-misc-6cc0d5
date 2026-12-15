@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4582": {
-      "messageId": 4582,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:20:12.636Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIR5msg3ByqBtcd9AABWZ07RiqfAvAEfQACSAoAAqo2AAFFOWRoBfuMsOM9BA",
-      "fileName": "Edjing_Mix_DJ_Music_Mixer_App_v9_4_12_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 218824360
-    }
-  }
+  "items": {}
 }
