@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4603": {
-      "messageId": 4603,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:29:12.449Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIR-2sg3jgWOSjmgnU6j3EJ9r29lKKtAAJyCgACqjYAAUVb1CfFtW6VpT0E",
-      "fileName": "Balance_Meditation_&_Sleep_v1_217_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 137277078
-    }
-  }
+  "items": {}
 }
