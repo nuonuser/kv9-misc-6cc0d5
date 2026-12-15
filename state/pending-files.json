@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4588": {
-      "messageId": 4588,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:22:08.625Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIR7Gsg3JAUCBueBw986_3Ti0ybeXKhAAJMCgACqjYAAUVrXiDXFZYXLz0E",
-      "fileName": "Flight_Tracker_+_v8_8_9_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 120855962
-    }
-  }
+  "items": {}
 }
