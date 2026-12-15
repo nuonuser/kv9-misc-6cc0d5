@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4558": {
-      "messageId": 4558,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:07:46.471Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRzmsg2TKTM3HKdGFfT8a9-nPLfoXBAAIRCgACqjYAAUVVxAaiGp7TXj0E",
-      "fileName": "PDF_Hero_PDF_Editor_&_Reader_v2_14_23_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 385403400
-    }
-  }
+  "items": {}
 }
