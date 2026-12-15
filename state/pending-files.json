@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4546": {
-      "messageId": 4546,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:00:53.357Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIRwmsg15Xtw3Vr7GCBVU-jc2K4IzIHAAIICgACqjYAAUU5CoA4TRnunT0E",
-      "fileName": "Color_Pop_AI_Coloring_Book_v2_72_00_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 205732003
-    }
-  }
+  "items": {}
 }
