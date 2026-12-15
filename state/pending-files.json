@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4692": {
-      "messageId": 4692,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T17:15:31.114Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAISVGshdbJtV9pqffPGa7vYGszlKa4MAAI1sgACK8ABSUFSWvbb1TbVPQQ",
-      "fileName": "‎Digital Camera_v1.11.3_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 84163400
-    }
-  }
+  "items": {}
 }
