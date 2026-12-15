@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4624": {
-      "messageId": 4624,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-15T06:42:38.539Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISEGsg4V6Remea1jSRsWQY7avh-NaCAALrCAACjcoBRcocS6fWjo9SPQQ",
-      "fileName": "SoundCloud 9.3.0 (NexaSC-b5) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 168471821
-    }
-  }
+  "items": {}
 }
