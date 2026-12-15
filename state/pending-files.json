@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4567": {
+      "messageId": 4567,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-15T06:12:21.187Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAIR12sg2kWLW9ReLnWUv_cLetSap2doAAIcCgACqjYAAUUIXifVJAITWz0E",
+      "fileName": "AdGuard_Ad_Blocker_for_Safari_v4_5_27_Subscription_Unlocked_blatant.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 49585348
+    }
+  }
 }
