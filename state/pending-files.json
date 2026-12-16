@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4713": {
-      "messageId": 4713,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-16T07:14:26.641Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISaWsiOlLva_nM1dpQI6RJ8usgiyjiAALPCAACxHMRRVELdbRG-6FoPQQ",
-      "fileName": "Lightroom_Photo_Editor_&_Video_v12_1_1_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 228375475
-    }
-  }
+  "items": {}
 }
