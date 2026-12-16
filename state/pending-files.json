@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4751": {
-      "messageId": 4751,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-16T09:39:31.091Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAISj2siXFLLdp7rx6IN5VOVnjrt0IP1AAIGsQACU3EBSfRdIHdSVLIwPQQ",
-      "fileName": "Assassin's Creed Black Flag .ipa",
-      "mimeType": "application/binary",
-      "fileSize": 609548417
-    }
-  }
+  "items": {}
 }
