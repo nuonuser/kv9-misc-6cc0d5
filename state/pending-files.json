@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4719": {
-      "messageId": 4719,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-16T07:17:50.904Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISb2siOx5RovMqSnaHWOcTfJh6vBdxAALZCAACxHMRRatggwo7aLEOPQQ",
-      "fileName": "EPIK_AI_Photo_&_Video_Editor_v7_6_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 200523309
-    }
-  }
+  "items": {}
 }
