@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "6325075744:4716": {
+      "messageId": 4716,
+      "chatId": 6325075744,
+      "userId": 6325075744,
+      "createdAt": "2026-12-16T07:15:37.442Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAISbGsiOpkTNT4EVGATxPdvdxXxEcULAAKMCgACnosRRRxt8PcEK9hOPQQ",
+      "fileName": "YouTube 21.50.4 (YTPlus 6.0.2) [@ipavault].ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 175240305
+    }
+  }
 }
