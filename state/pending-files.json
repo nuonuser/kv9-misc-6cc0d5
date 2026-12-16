@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4707": {
-      "messageId": 4707,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-16T07:12:13.102Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISY2siOczSTD0M7CglBa20NAZEJGjvAALKCAACxHMRRakfqdgDxVBQPQQ",
-      "fileName": "Adobe_Premiere_Video_Editor_v26_26_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 126521833
-    }
-  }
+  "items": {}
 }
