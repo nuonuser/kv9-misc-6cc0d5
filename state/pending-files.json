@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4701": {
-      "messageId": 4701,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-16T07:09:03.683Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISXWsiOQ9Fy9e9mSwixIcSESauBukyAAKuCAACxHMRReTyObPp0EgHPQQ",
-      "fileName": "MyFitnessPal_Calorie_Counter_v26_50_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 224563593
-    }
-  }
+  "items": {}
 }
