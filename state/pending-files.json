@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4865": {
-      "messageId": 4865,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T15:46:27.311Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITAWskA9PxVJs5ZLizH7OM6JfVL1YwAAKYCAACu9IhRYKD_bPf7SrtPQQ",
-      "fileName": "TOR_Browser_Onion_TORVPN,Thor_v13_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 177860433
-    }
-  }
+  "items": {}
 }
