@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4794": {
-      "messageId": 4794,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T11:39:20.041Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISumsjyedQyvxcpeAXq4VDsF3FUZAmAAKRCAACu9IhRct6gVSrJjP8PQQ",
-      "fileName": "Bearable_Symptom_Tracker_v1_0_621_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 70451964
-    }
-  }
+  "items": {}
 }
