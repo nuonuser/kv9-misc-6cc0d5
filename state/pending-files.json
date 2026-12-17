@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4815": {
-      "messageId": 4815,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T11:52:25.004Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISz2sjzPjifyPJ-3fd9UTXdg300ZjFAAIdCQACxHMRRcujqh-sY4_UPQQ",
-      "fileName": "iScreen_Widgets_&_Wallpaper_v5_1_48_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 371513360
-    }
-  }
+  "items": {}
 }
