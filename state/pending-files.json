@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4824": {
-      "messageId": 4824,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T11:57:40.660Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIS2GsjzjQ0Jdq9dzrwUef5b3Nx49hRAAI5CQACxHMZRVhJT7ArccBWPQQ",
-      "fileName": "QR_Code_Reader，Barcode_Scanner_v2026_12_1_Subscription_Unlocked.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 63156379
-    }
-  }
+  "items": {}
 }
