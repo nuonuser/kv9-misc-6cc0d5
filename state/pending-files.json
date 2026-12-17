@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4827": {
+      "messageId": 4827,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-17T11:58:28.699Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAIS22sjzmQpfVCKdvmpN8XvGDlXLLr7AAJECQACxHMZRSu2wq5ROojpPQQ",
+      "fileName": "Calculator_Air_AI_Math_Agent_v2026_12_1_Subscription_Unlocked_blatant.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 69493476
+    }
+  }
 }
