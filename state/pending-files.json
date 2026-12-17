@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4782": {
-      "messageId": 4782,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T11:33:32.709Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISrmsjyIxjzkok-YQ4MAABf9X4YMfikgAC7QkAAsRzGUXBmQABkOU22Q09BA",
-      "fileName": "SNOW_AI_Profile_v15_6_0_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 195424350
-    }
-  }
+  "items": {}
 }
