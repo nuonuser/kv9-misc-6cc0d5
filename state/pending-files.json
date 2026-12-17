@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4776": {
-      "messageId": 4776,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-17T11:31:11.016Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAISqGsjx_4ULQAB1Kx65PQhv7c_feIJkAAC6wkAAsRzGUU1VPpF0ovHxD0E",
-      "fileName": "B612_AI_Photo&Video_Editor_v15_6_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 194838698
-    }
-  }
+  "items": {}
 }
