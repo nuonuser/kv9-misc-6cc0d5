@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4930": {
-      "messageId": 4930,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-18T09:53:57.153Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITQmslArUDB86ftbrWuUhd5yiCAvCOAAIxCQACu9IpRfTcLqqsBO2rPQQ",
-      "fileName": "StressWatch_AI_Stress_Monitor_v3_4_12_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 371996643
-    }
-  }
+  "items": {}
 }
