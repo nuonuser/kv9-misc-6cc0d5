@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4967": {
-      "messageId": 4967,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-18T18:22:07.011Z",
-      "kind": "سند",
-      "fileId": "BQACAgQAAxkBAAITZ2slec2iAYP5p1LN9KoGc-Jx-F8BAALHIQACTb4pUQhic15zPmzBPQQ",
-      "fileName": "PartyGame-iOS-AdHoc.ipa",
-      "mimeType": "application/x-itunes-ipa",
-      "fileSize": 17095565
-    }
-  }
+  "items": {}
 }
