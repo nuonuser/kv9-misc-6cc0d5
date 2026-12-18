@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4933": {
-      "messageId": 4933,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-18T09:59:10.764Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITRWslA-5iaU1IZKoMXgOwMzccA2_qAAIyCQACu9IpRckqp1cf4zBPPQQ",
-      "fileName": "Cleanup_Phone_Storage_Cleaner_v6_30_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 77531491
-    }
-  }
+  "items": {}
 }
