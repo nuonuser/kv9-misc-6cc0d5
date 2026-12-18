@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4918": {
-      "messageId": 4918,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-18T09:45:28.029Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITNmslAAG37jYiOIU_5WyFm7XLsQJyKAAC8QgAArvSKUWI_GnjrS19_j0E",
-      "fileName": "MD_Widgets_Live_Wallpaper_v4_4_5_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 230162902
-    }
-  }
+  "items": {}
 }
