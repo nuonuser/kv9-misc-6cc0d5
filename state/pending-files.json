@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4939": {
+      "messageId": 4939,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-18T10:02:06.531Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAITS2slBJ59cTCr14_9LhZiFQY6s5PvAAJTCAACvy0gRcbQnRDv1nA_PQQ",
+      "fileName": "X 12.53 NFB+TWI 7.5.0 [@ipavault].ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 279038876
+    }
+  }
 }
