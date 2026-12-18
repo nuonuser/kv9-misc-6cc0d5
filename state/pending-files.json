@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:4906": {
-      "messageId": 4906,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-18T09:28:44.005Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITKmsk_Mt8CUIMV6iDjuXNknnKTXIFAALBCAACu9IpRb-O-2derSP9PQQ",
-      "fileName": "Koloro_Presets_&_HD_Enhancer_v4_6_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 104722944
-    }
-  }
+  "items": {}
 }
