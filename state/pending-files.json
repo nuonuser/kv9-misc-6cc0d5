@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:4927": {
+      "messageId": 4927,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-18T09:53:18.569Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAITP2slAo5QGDOwWxWt_nT1EttaZT6rAAIJCQACu9IpRfTowwjdsfX3PQQ",
+      "fileName": "Dictionary_&_Translator_v36_8_Subscription_Unlocked_blatant_Patched.ipa",
+      "mimeType": "application/zip",
+      "fileSize": 14969485
+    }
+  }
 }
