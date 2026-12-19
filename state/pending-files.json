@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5007": {
-      "messageId": 5007,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T17:27:49.581Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITj2smvpWcux9Hfj4w_--x8v2AqOdFAAJqCgACu9IxRXUkPkVUiHS9PQQ",
-      "fileName": "Adobe_Express_Create_Anything_v31_3_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 155357270
-    }
-  }
+  "items": {}
 }
