@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4989": {
-      "messageId": 4989,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T17:01:41.604Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITfWsmuHU88XhfXnUbvSGny9nuGASoAAL3BwACaj4oRZWbzkw2eMppPQQ",
-      "fileName": "Kapi_Cam_Y2K_&_CCD_Camera_v4_52_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 118711193
-    }
-  }
+  "items": {}
 }
