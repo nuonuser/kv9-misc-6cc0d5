@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5004": {
-      "messageId": 5004,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T17:11:38.776Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITjGsmusqJVNo52Do3Xb4IbzoMkMTcAAKBCgACaj4wRWrJb_M6m5cCPQQ",
-      "fileName": "Crsel_Carousel,_Collage_Maker_v1_7_4_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 149710886
-    }
-  }
+  "items": {}
 }
