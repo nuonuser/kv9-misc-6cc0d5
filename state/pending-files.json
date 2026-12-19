@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4992": {
-      "messageId": 4992,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T17:05:28.871Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITgGsmuVjfKCzvWW1PHqy_wOML1PCnAAL-BwACaj4oRRvpByQ_SzEjPQQ",
-      "fileName": "Lyfta_Gym_&_Workout_Tracker_v1_177_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 90131788
-    }
-  }
+  "items": {}
 }
