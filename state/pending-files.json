@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:4986": {
-      "messageId": 4986,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T17:00:36.545Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAITemsmuDQ1DciI8sAUbSI_7riuZexpAAL1BwACaj4oRaa0wG7V_B3xPQQ",
-      "fileName": "SoundLab_Audio_Editor_v2_11_10_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 137889494
-    }
-  }
+  "items": {}
 }
