@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5013": {
-      "messageId": 5013,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-19T18:20:24.733Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAITlWsmyuikPFrOzqzxZzuL8oKCc8ZYAALmwgACUvc4SSBOgbFsf-VjPQQ",
-      "fileName": "‎Pro Camera : Iris_v1.5.1_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 17525016
-    }
-  }
+  "items": {}
 }
