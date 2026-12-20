@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "5821277029:5058": {
+      "messageId": 5058,
+      "chatId": 5821277029,
+      "userId": 5821277029,
+      "createdAt": "2026-12-20T16:06:47.483Z",
+      "kind": "سند",
+      "fileId": "BQACAgIAAxkBAAITwmsn_Rfg1bDTlp3WQKu2KkIYkORzAAKmrAACj1HwSMEUxgU6ta_GPQQ",
+      "fileName": "Minecraft - [1.26.70].ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 697008752
+    }
+  }
 }
