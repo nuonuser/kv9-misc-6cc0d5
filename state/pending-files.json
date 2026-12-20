@@ -54,6 +54,17 @@
       "fileName": "Nagram 13.5 (iQTele 1.6-v2) [@ipavault].ipa",
       "mimeType": "application/octet-stream",
       "fileSize": 149761345
+    },
+    "6325075744:5045": {
+      "messageId": 5045,
+      "chatId": 6325075744,
+      "userId": 6325075744,
+      "createdAt": "2026-12-20T15:29:59.456Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAITtWsn9G9ns1UEMQlSVrsVKUr6f9IIAAIQCAACG4hBRUUuQD83k_n-PQQ",
+      "fileName": "RyukGram 2.1.0 (IG 459.1.0) [@ipavault].ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 399531295
     }
   }
 }
