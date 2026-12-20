@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "6325075744:5016": {
+      "messageId": 5016,
+      "chatId": 6325075744,
+      "userId": 6325075744,
+      "createdAt": "2026-12-20T12:42:10.484Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAITmGsm6lzpH3SAX58BJrS-mQklvvuZAALPCAACG4gxRRNXOMOwXhVMPQQ",
+      "fileName": "Spotify 9.2.6 (Vitrine 1.0.0-b22) No Plugins.ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 167774575
+    }
+  }
 }
