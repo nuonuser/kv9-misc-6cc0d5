@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:5067": {
-      "messageId": 5067,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-20T16:28:52.199Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAITy2soAkR2cINJ-9seGbKgVrIald8xAALwlwAC1OaoSI2-vOneZ9KtPQQ",
-      "fileName": "Hello Neighbor - HaS [1.9] (tg@ipaDuck).ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 945006338
-    }
-  }
+  "items": {}
 }
