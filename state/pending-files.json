@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "6325075744:5040": {
+      "messageId": 5040,
+      "chatId": 6325075744,
+      "userId": 6325075744,
+      "createdAt": "2026-12-20T15:29:51.376Z",
+      "kind": "سند",
+      "fileId": "BQACAgEAAxkBAAITsGsn9G8ihItJbwQT3EdHLPw_UYHnAAKwBwACG4g5ReeRXa02Xs68PQQ",
+      "fileName": "Swiftgram 13.5.1 TF (iQTele 1.6-v2) [@ipavault].ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 102377011
+    }
+  }
 }
