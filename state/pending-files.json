@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5124": {
-      "messageId": 5124,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:06:24.200Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUBGsqoAABbpBNnuPXhP3_Hi7HIpOoWwACmwsAArTGWUUdZvJj_gna1T0E",
-      "fileName": "AI_Calorie_Tracker_by_Yazio_v26_50_4_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 237801569
-    }
-  }
+  "items": {}
 }
