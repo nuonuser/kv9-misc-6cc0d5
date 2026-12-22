@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5142": {
-      "messageId": 5142,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:16:37.600Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUFmsqomUP28YSajKt8tj6HVeyThovAAI8FwAC9ItBRbmnGETSF0whPQQ",
-      "fileName": "WPS_Office_AI_Doc,_PDF,_Sheet_v26_12_1_PRO+AI_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 331330565
-    }
-  }
+  "items": {}
 }
