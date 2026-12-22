@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5083": {
-      "messageId": 5083,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T15:51:14.926Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIT22sqnHImXvh_VqpnRbfGk7wTRmXqAALCEQAC9ItJRS1tKZuK_N5PPQQ",
-      "fileName": "VDIT_AI_Captions_&_Subtitles_v5_1_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 233994362
-    }
-  }
+  "items": {}
 }
