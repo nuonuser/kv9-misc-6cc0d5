@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5198": {
-      "messageId": 5198,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T17:05:16.253Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUTmsqrcypf7KTKnUc9AoWCrvlYQjbAALHCwACtMZZRc5J5AZZObouPQQ",
-      "fileName": "VSCO_Photo_&_Video_Editor_v464_0_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 159185415
-    }
-  }
+  "items": {}
 }
