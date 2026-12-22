@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5130": {
-      "messageId": 5130,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:09:09.451Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUCmsqoKXkhMMUgH0t3sjicVN_xqitAAIWCgACrwABSEXWbMk1UI99ED0E",
-      "fileName": "Threads 460.0.0 (ThreadSaver) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 147425982
-    }
-  }
+  "items": {}
 }
