@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5151": {
-      "messageId": 5151,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:22:44.991Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUH2sqo9TFLCd2R9s7xRuQ-b0wS1wMAAJREQAC9ItJRXBmugddSm4IPQQ",
-      "fileName": "Flightradar24_Flight_Tracker_v11_18_0_Gold_Lifetime_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 239842823
-    }
-  }
+  "items": {}
 }
