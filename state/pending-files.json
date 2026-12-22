@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5145": {
-      "messageId": 5145,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:18:49.868Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUGWsqoukfuCXP_DlrU6cIZ0WCva1xAAI5EQAC9ItJRW21IqY5NqfbPQQ",
-      "fileName": "CamScanner_PDF_Scanner_App_v7_32_0_VIP_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 225311301
-    }
-  }
+  "items": {}
 }
