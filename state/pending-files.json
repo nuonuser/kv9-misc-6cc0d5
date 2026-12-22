@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5186": {
-      "messageId": 5186,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:55:54.471Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUQmsqq5rVk25x4tBOGShrxBVyy7wKAAJ9EQAC9ItJRV-R8x2RKupZPQQ",
-      "fileName": "SCRL_Photo_Collage_Maker_v9_70_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 116115463
-    }
-  }
+  "items": {}
 }
