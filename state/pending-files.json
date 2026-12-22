@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:5115": {
-      "messageId": 5115,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-22T16:01:56.345Z",
-      "kind": "سند",
-      "fileId": "BQACAgQAAxkBAAIT-2sqnvSbpDDjohsWct_lCIrjEOR2AAJeIQACtodQUUIhxbh32jYTPQQ",
-      "fileName": "Cutino.ipa",
-      "mimeType": "application/x-itunes-ipa",
-      "fileSize": 22363157
-    }
-  }
+  "items": {}
 }
