@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5180": {
-      "messageId": 5180,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:54:02.567Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUPGsqqyolUXUrfjBl_fr765TzHKbaAAJ2EQAC9ItJRTJ8d11AcaIBPQQ",
-      "fileName": "STNDRD_Workout_&_Fitness_Plans_v4_2_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 100302879
-    }
-  }
+  "items": {}
 }
