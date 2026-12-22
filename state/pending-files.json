@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5169": {
-      "messageId": 5169,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-22T16:33:55.141Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUMWsqpnP1hjFvNjBWi3Rq4DtuEdiBAAJnEQAC9ItJRf-GjCmJejZwPQQ",
-      "fileName": "Video_Editor_·_v3_22_2_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 150058783
-    }
-  }
+  "items": {}
 }
