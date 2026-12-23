@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5255": {
-      "messageId": 5255,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:54:03.372Z",
-      "kind": "سند",
-      "fileId": "BQACAgQAAxkBAAIUh2sr4ItsSLp8UfGGzbO0pNczXJcoAAIQIwAC_VNQUd1WzoCvGVQ3PQQ",
-      "fileName": "Teledark_13.5.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 91157812
-    }
-  }
+  "items": {}
 }
