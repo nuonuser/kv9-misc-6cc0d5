@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5252": {
-      "messageId": 5252,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:51:57.308Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUhGsr4A1LIYiLPekGpxn4UNh0-uAjAALzCQACIvhYRc_FK6JOWuubPQQ",
-      "fileName": "Turrit 1.6.4 (iQTele 1.6-v2) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 116180527
-    }
-  }
+  "items": {}
 }
