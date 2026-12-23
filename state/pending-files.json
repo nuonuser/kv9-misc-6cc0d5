@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5219": {
-      "messageId": 5219,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:19:35.944Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUY2sr2HcfYV8nlpI5FJewCClAJxhtAAJ7CAACtMZhRSG1vtQTewYZPQQ",
-      "fileName": "Home_Workout_No_Equipments_v1_57_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 194776613
-    }
-  }
+  "items": {}
 }
