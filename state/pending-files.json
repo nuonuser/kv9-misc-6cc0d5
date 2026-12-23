@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5263": {
-      "messageId": 5263,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T16:30:58.646Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIUj2sr90JVcaIoqe87VJF2V17uHHS-AAJcoQACOnBYSRs8hctPFM9mPQQ",
-      "fileName": "‎MD Vinyl Music A…_v3.11.5_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 129775980
-    }
-  }
+  "items": {}
 }
