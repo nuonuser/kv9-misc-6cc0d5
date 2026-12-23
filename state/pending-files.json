@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5213": {
-      "messageId": 5213,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:16:11.166Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUXWsr16sR0n0WqVAxuHxi4PK6CnotAAIgDAACtMZZRXpuRnBWMYmOPQQ",
-      "fileName": "Hevy_Workout_Tracker_Gym_Log_v3_6_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 152803890
-    }
-  }
+  "items": {}
 }
