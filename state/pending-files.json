@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5228": {
-      "messageId": 5228,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:29:03.401Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUbGsr2q8XoRjD1HFiX24y7Hx4htTkAALSCAACtMZhRXBX_M7dEVy1PQQ",
-      "fileName": "Fitness_App_Gym_Workout_Plan_v1_35_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 130119635
-    }
-  }
+  "items": {}
 }
