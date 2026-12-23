@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5260": {
-      "messageId": 5260,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T16:29:20.174Z",
-      "kind": "سند",
-      "fileId": "BQACAgIAAxkBAAIUjGsr9uDpjM9Gg_t4-SJK8vbLzDpLAAKztwACPd5ISTfA-bbomEkiPQQ",
-      "fileName": "‎Citrus 1 Tap Phot…_v2.6.5_tg@Sa1y0miii.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 71152290
-    }
-  }
+  "items": {}
 }
