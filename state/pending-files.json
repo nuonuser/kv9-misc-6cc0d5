@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5231": {
-      "messageId": 5231,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-23T14:30:14.283Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUb2sr2vaBS3vHtJRVVi5IbK7JfFwuAALTCAACtMZhRWvMjWVQb42pPQQ",
-      "fileName": "LINE_Camera_Photo_editor_v18_7_6_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 206031306
-    }
-  }
+  "items": {}
 }
