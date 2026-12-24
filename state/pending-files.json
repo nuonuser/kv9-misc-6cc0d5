@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5291": {
-      "messageId": 5291,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-24T15:21:22.950Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUq2stOHKQu0cE90H0_DXR8iKmug1kAAI5CQACgKppRQphr9S4SFa7PQQ",
-      "fileName": "Drafts v56.0.3 Subscription Unlocked blatant Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 52582251
-    }
-  }
+  "items": {}
 }
