@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5288": {
-      "messageId": 5288,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-24T15:10:58.225Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUqGstNgKrQooKDJM3sCAbmb_g84ciAAI4CQACgKppRZ49gmCs_fvQPQQ",
-      "fileName": "Diamond_Finder_for_Minecraft_+_v10_0_0_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 39539531
-    }
-  }
+  "items": {}
 }
