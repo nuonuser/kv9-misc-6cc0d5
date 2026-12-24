@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5285": {
-      "messageId": 5285,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-24T15:10:20.472Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUpWstNdxtN4qPMod8IPRhwbJqFAKGAAI1CQACgKppRd9qpQ6sLq2dPQQ",
-      "fileName": "Duet Display v3.3.2 Subscription Unlocked blatant Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 43440786
-    }
-  }
+  "items": {}
 }
