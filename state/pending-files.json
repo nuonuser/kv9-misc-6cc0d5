@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5270": {
-      "messageId": 5270,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-24T14:53:42.055Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUlmstMfUnaWlH2SRz0yRGqwZcEmieAALlCAACgKppRfTMqXyHPiIyPQQ",
-      "fileName": "LEMO_FM_White_Noise_&_Music_v2_7_2_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 102121774
-    }
-  }
+  "items": {}
 }
