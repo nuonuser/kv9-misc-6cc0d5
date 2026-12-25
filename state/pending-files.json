@@ -1,3 +1,15 @@
 {
-  "items": {}
+  "items": {
+    "6325075744:5294": {
+      "messageId": 5294,
+      "chatId": 6325075744,
+      "userId": 6325075744,
+      "createdAt": "2026-12-25T01:26:45.093Z",
+      "kind": "سند",
+      "fileId": "BQACAgIAAxkBAAIUrmsttV14kcmeDLbALRwIYFAHQ-KaAAL7qgACvJPZSNROZfGn0kGCPQQ",
+      "fileName": "Stray_IPAStrong.ipa",
+      "mimeType": "application/octet-stream",
+      "fileSize": 403094928
+    }
+  }
 }
