@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5333": {
-      "messageId": 5333,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-26T16:23:26.352Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIU1Wsv6f4NsKigj2FSaD0V0pGSpI7wAAI8DAAC8OV4RbUW1Q6iDFuTPQQ",
-      "fileName": "WQFiles 0.9.93.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 4409193
-    }
-  }
+  "items": {}
 }
