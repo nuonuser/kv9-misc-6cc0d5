@@ -1,15 +1,3 @@
 {
-  "items": {
-    "6325075744:5336": {
-      "messageId": 5336,
-      "chatId": 6325075744,
-      "userId": 6325075744,
-      "createdAt": "2026-12-26T16:23:46.081Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIU2Gsv6hEO8AyEFHv52BwG75_iDPjBAAJHCAAC8OVwRUaQwHWkmgL2PQQ",
-      "fileName": "RyukGram 2.2.0 (IG 460.0.0) [@ipavault].ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 415584043
-    }
-  }
+  "items": {}
 }
