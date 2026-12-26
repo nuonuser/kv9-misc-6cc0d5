@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5319": {
-      "messageId": 5319,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-26T15:51:32.312Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIUx2sv4oRr1y6uAfKhcTpEAAFR5eJMuwACwAcAAgJicUUTDvpOVcTWNj0E",
-      "fileName": "Wallcraft_–_Wallpapers,_live_v3_45_Pro_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 130061827
-    }
-  }
+  "items": {}
 }
