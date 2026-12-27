@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5358": {
-      "messageId": 5358,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-27T16:32:57.085Z",
-      "kind": "سند",
-      "fileId": "BQACAgQAAxkBAAIU7msxPbiyE_twb1NnxdZ9zlpQ8RrDAALCIQAC6JiJUdQu8DMC479PPQQ",
-      "fileName": "SibStar-1.3.7.ipa",
-      "mimeType": "application/octet-stream",
-      "fileSize": 46062194
-    }
-  }
+  "items": {}
 }
