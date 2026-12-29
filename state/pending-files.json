@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5433": {
-      "messageId": 5433,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-29T16:30:27.148Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIVOWsz4CKIqxBw68LANsjIf-0C-B3_AALJCAACG0KYRU5GjODF03RMPQQ",
-      "fileName": "Not_Boring_Habits_v3_40_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 252767392
-    }
-  }
+  "items": {}
 }
