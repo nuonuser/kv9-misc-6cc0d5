@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5424": {
-      "messageId": 5424,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-29T15:57:22.981Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIVMGsz2GJ6zBWGNJYhYrtVShXejb59AALMCAACG0KgRX-hQNejkQRGPQQ",
-      "fileName": "Water_Air_Water_Tracker_v2026_12_4_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 75859069
-    }
-  }
+  "items": {}
 }
