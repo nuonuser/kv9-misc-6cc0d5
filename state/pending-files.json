@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5436": {
-      "messageId": 5436,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-29T17:36:58.684Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIVPGsz77rcEr37KbuR7y6p83doaZ2TAAJkBwACvrehRc49FGvoBT9vPQQ",
-      "fileName": "Rest_Fix_Your_Sleep_For_Good_v3_215_0_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 135184031
-    }
-  }
+  "items": {}
 }
