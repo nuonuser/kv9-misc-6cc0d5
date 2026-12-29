@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5412": {
-      "messageId": 5412,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-29T15:50:17.489Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIVJGsz1rmkVSzYc1l-c8VHi7n2yTlyAAK7CAACG0KgRTCZrW7Kx6npPQQ",
-      "fileName": "PUSH_Workout_&_Gym_Tracker_v4_5_1_Subscription_Unlocked_blatant.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 88748901
-    }
-  }
+  "items": {}
 }
