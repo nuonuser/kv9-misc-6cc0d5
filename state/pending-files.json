@@ -1,15 +1,3 @@
 {
-  "items": {
-    "5821277029:5476": {
-      "messageId": 5476,
-      "chatId": 5821277029,
-      "userId": 5821277029,
-      "createdAt": "2026-12-30T17:07:58.403Z",
-      "kind": "سند",
-      "fileId": "BQACAgEAAxkBAAIVZGs1Om7rTRm6It4if3m94aQ9eflXAAL6BgACvrepRaDzDRCCvC-iPQQ",
-      "fileName": "Fonts_AI_Stickers_v8_4_58_Subscription_Unlocked_blatant_Patched.ipa",
-      "mimeType": "application/zip",
-      "fileSize": 68677988
-    }
-  }
+  "items": {}
 }
